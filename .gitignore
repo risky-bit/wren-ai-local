@@ -1,0 +1,22 @@
+# OS generated files
+.DS_Store
+.checkpoints/
+
+# Environment variables (secrets)
+.env
+
+# Wren AI Generated files
+.wrenai/
+wren-launcher*
+*.tar.gz
+docker-compose.yaml
+
+# Node modules (if any)
+node_modules/
+npm-debug.log
+
+# Python (if any)
+__pycache__/
+*.pyc
+venv/
+.venv/
